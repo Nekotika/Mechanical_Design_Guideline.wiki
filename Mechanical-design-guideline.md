@@ -4,9 +4,13 @@ This wiki describes the standards and procedures for designing mechanical parts 
 
 ![Blank diagram](https://github.com/Nekotika/Mechanical_Design_Guideline/assets/90783558/6b1d0c9c-049a-415a-9443-86bd88a24cf3)
 
-##Importance of the workflow for preservation of intellectual property:
+## Importance of the workflow for preservation of intellectual property:
 
 The process of development of a mechanical project is iterative and in a way, cyclic. It is necessary to evaluate and test, as well as redesigning or returning to basics, in case the results are not favorable. After multiple iterations, anything from schematics to 3D models changes in appearance and complexity. It is important for stakeholders and investors, in particular, that the most recent version can be easily showcased. Moreover, decisions made by the design team must be justifiable at any point when looking back. To properly represent even just the major changes, it is necessary to keep each version preserved separately. That way it is always possible to return, record, and report the design process.
+
+## Intended use:
+
+To aid in the organization of schematics, contacts, links, and design files, a copy of this repository can serve as a template/guideline for detailed and comprehensive reporting. In the flowchart above, every time a loop is formed, returning to a previous stage, a new branch is to be made in the repository. Every new branch must contain new versions of the requirements, proposal, etc. It is advisable to highlight the changes and leave notes about them. The version that is proven to be the most adequate should be merged with the main, making it the latest development in the project.
 
 ## Specifics about the workflow:
 
